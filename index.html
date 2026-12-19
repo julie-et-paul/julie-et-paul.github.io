@@ -3,212 +3,207 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Julie &amp; Paul — 12 juin 2027</title>
+<title>Julie &amp; Paul — 18 septembre 2027</title>
 <meta name="description" content="Toutes les informations pour notre mariage et le formulaire de réponse.">
-<meta name="theme-color" content="#5C1726">
+<meta name="theme-color" content="#7D1B2C">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap">
 <style>
-/* Mise en page : ouverture bordeaux plein cadre, prénoms en Bodoni à gauche,
-   une arche bordeaux profond cerclée d'or à droite qui porte la date. Ensuite, sections sur fond
-   ivoire en grille asymétrique (titre à gauche, contenu à droite), filets fins. */
+/* Mise en page : ouverture burgundy plein cadre, prénoms en Bodoni à gauche,
+   une arche (photo ou date) à droite. Ensuite, sections sur fond crème en grille
+   asymétrique (titre à gauche, contenu à droite), filets fins. Tout le texte
+   est burgundy ; aucune autre couleur que le burgundy et les crèmes. */
 :root{
-  --ivory:#FFFCF5;        /* fond principal */
-  --bordeaux:#5C1726;     /* couleur signature */
-  --bordeaux-deep:#3E0E19;
-  --bordeaux-soft:#8A3A4A;
-  --gold:#D9AE4F;         /* doré, en touches */
-  --gold-pale:#F6EBE5;    /* rosé poudré, bandes claires */
-  --ink:#2B1419;          /* texte */
-  --ink-soft:#6E5459;
-  --rule:#E8DCCB;         /* filets */
-  --on-dark:#FFF6DC;      /* texte sur bordeaux */
-  --on-dark-soft:#E5C9C0;
+  --cream:#F4ECDF;          /* fond principal */
+  --cream-deep:#EBDFCC;     /* bandes de section */
+  --cream-light:#FBF6EE;    /* formulaire, cartes */
+  --burgundy:#7D1B2C;       /* couleur signature : ouverture, boutons, titres */
+  --burgundy-deep:#5C1220;  /* pied de page, survols */
+  --burgundy-ink:#5E1724;   /* texte courant */
+  --burgundy-soft:#9A4A55;  /* étiquettes, indications */
+  --rule:#DCC8B3;           /* filets */
+  --on-dark:#F7EEE2;        /* texte sur burgundy */
+  --on-dark-soft:#E6CFC6;
 
   --f-display:"Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
-  --f-body:"Jost", "Futura", "Century Gothic", "Helvetica Neue", Arial, sans-serif;
+  --f-body:"Cormorant Garamond", "Garamond", "EB Garamond", Georgia, serif;
 
-  --step--1:.8125rem; --step-0:1.0625rem; --step-1:1.35rem; --step-2:1.8rem;
+  --step--1:.9rem; --step-0:1.2rem; --step-1:1.45rem; --step-2:1.9rem;
   --step-3:clamp(2.2rem, 1.5rem + 2.2vw, 3rem);
-  --step-4:clamp(3.4rem, 1.6rem + 7.5vw, 7.5rem);
+  --step-4:clamp(3.6rem, 1.8rem + 7.5vw, 7.8rem);
   color-scheme: light;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--f-body);font-weight:400;font-size:var(--step-0);line-height:1.65;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--cream);color:var(--burgundy-ink);font-family:var(--f-body);font-weight:500;font-size:var(--step-0);line-height:1.55;-webkit-font-smoothing:antialiased}
 img{max-width:100%}
 [hidden]{display:none!important}
-a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--gold)}
-a:hover{color:var(--bordeaux)}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-h1,h2,h3{font-family:var(--f-display);font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--burgundy-soft)}
+a:hover{color:var(--burgundy)}
+:focus-visible{outline:2px solid var(--burgundy);outline-offset:3px}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;line-height:1.05;text-wrap:balance;margin:0;color:var(--burgundy)}
 p{margin:0}
 .wrap{max-width:1180px;margin-inline:auto;padding-inline:clamp(16px,5vw,56px)}
-.label{font-size:var(--step--1);letter-spacing:.24em;text-transform:uppercase;font-weight:500}
-.lead{color:var(--ink-soft);max-width:58ch}
-.dot{display:inline-block;width:.45em;height:.45em;border-radius:50%;background:var(--gold);vertical-align:middle;margin-inline:.5em}
+.label{font-size:var(--step--1);letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.lead{max-width:56ch;font-size:1.25rem}
 
 /* ---------- Navigation ---------- */
-.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--ivory);border-bottom:1px solid var(--rule)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--cream);border-bottom:1px solid var(--rule)}
 .nav .wrap{display:flex;align-items:center;gap:1.5rem;min-height:4rem}
-.nav .mono{font-family:var(--f-display);font-style:italic;font-size:1.5rem;text-decoration:none;color:var(--bordeaux);white-space:nowrap}
+.nav .mono{font-family:var(--f-display);font-style:italic;font-size:1.5rem;text-decoration:none;color:var(--burgundy);white-space:nowrap}
 .nav ul{list-style:none;margin:0 0 0 auto;padding:0;display:flex;align-items:center;gap:.25rem;overflow-x:auto;scrollbar-width:none;min-width:0}
 .nav ul::-webkit-scrollbar{display:none}
-.nav li a{display:block;padding:.5rem .8rem;text-decoration:none;font-size:var(--step--1);letter-spacing:.16em;text-transform:uppercase;font-weight:500;white-space:nowrap}
-.nav li a:not(.cta):hover{color:var(--bordeaux);text-decoration:underline;text-decoration-color:var(--gold)}
-.nav li a.cta{background:var(--bordeaux);color:var(--gold);border-radius:999px;padding-inline:1.1rem}
-.nav li a.cta:hover{background:var(--bordeaux-deep)}
+.nav li a{display:block;padding:.5rem .8rem;text-decoration:none;font-size:.95rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;white-space:nowrap;color:var(--burgundy)}
+.nav li a:not(.cta):hover{text-decoration:underline}
+.nav li a.cta{background:var(--burgundy);color:var(--on-dark);border-radius:999px;padding-inline:1.1rem}
+.nav li a.cta:hover{background:var(--burgundy-deep);color:var(--on-dark)}
 @media (max-width:600px){.nav .mono{display:none}.nav ul{margin-left:0}.nav li:has(.cta){order:-1}}
 
-/* ---------- Hero ---------- */
-.hero{background:var(--bordeaux);color:var(--on-dark);padding-block:clamp(3rem,7vw,6rem);position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:auto -10% -55% auto;width:70vw;aspect-ratio:1;max-width:none;border-radius:50%;border:1px solid color-mix(in srgb,var(--gold) 22%,transparent);pointer-events:none}
+/* ---------- Ouverture ---------- */
+.hero{background:var(--burgundy);color:var(--on-dark);padding-block:clamp(3rem,7vw,6rem);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -10% -55% auto;width:70vw;aspect-ratio:1;max-width:none;border-radius:50%;border:1px solid color-mix(in srgb,var(--on-dark) 16%,transparent);pointer-events:none}
 .hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:center}
 @media (max-width:820px){.hero-grid{grid-template-columns:1fr}}
-.hero-copy{display:grid;gap:1.75rem;align-content:center}
-.hero .label{color:var(--gold)}
+.hero-copy{display:grid;gap:1.5rem;align-content:center}
+.hero .kicker{font-family:var(--f-display);font-style:italic;font-size:var(--step-1);color:var(--on-dark-soft)}
 .hero h1{font-size:var(--step-4);letter-spacing:-.02em;color:var(--on-dark)}
 .hero h1 .line{display:block}
-.hero h1 .amp{font-style:italic;color:var(--gold);font-size:.75em;padding-right:.15em}
-.hero .where{color:var(--on-dark-soft);max-width:34ch}
-.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.hero h1 .amp{font-style:italic;font-size:.75em;padding-right:.15em;color:var(--on-dark-soft)}
+.hero .when{display:grid;gap:.3rem;padding-top:1.25rem;border-top:1px solid color-mix(in srgb,var(--on-dark) 30%,transparent);max-width:30rem}
+.hero .when .date{font-family:var(--f-display);font-size:var(--step-2)}
+.hero .when .where{color:var(--on-dark-soft);font-size:1.25rem}
+.countdown{font-size:var(--step--1);letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--on-dark-soft);font-variant-numeric:tabular-nums}
+.countdown b{font-family:var(--f-display);font-weight:400;font-size:1.7rem;letter-spacing:0;color:var(--on-dark);margin-right:.4rem;vertical-align:-.1em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:.25rem}
 
-.arch{justify-self:center;width:min(100%,380px);aspect-ratio:3/4;background:var(--bordeaux-deep);color:var(--on-dark);border:1px solid var(--gold);border-bottom:0;border-radius:999px 999px 0 0;display:grid;align-content:end;justify-items:center;text-align:center;padding:2.5rem 1.5rem 2.25rem;gap:.35rem;position:relative;animation:arch 1.2s cubic-bezier(.2,.7,.2,1) both}
-.arch::before{content:"";position:absolute;inset:14px 14px 0;border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);border-bottom:0;border-radius:999px 999px 0 0;pointer-events:none}
-.arch .day{color:var(--gold);font-size:var(--step--1);letter-spacing:.3em;text-transform:uppercase;font-weight:500}
-.arch .big{font-family:var(--f-display);font-size:clamp(3.4rem,2.5rem + 3vw,5rem);line-height:.95;font-variant-numeric:lining-nums}
-.arch .big i{font-style:italic;color:var(--gold);font-size:.55em;display:block;line-height:1.2}
-.arch .year{font-family:var(--f-display);font-style:italic;font-size:var(--step-1)}
-.countdown{margin-top:1rem;padding-top:1rem;border-top:1px solid color-mix(in srgb,var(--gold) 40%,transparent);color:var(--on-dark-soft);font-size:var(--step--1);letter-spacing:.12em;text-transform:uppercase;font-weight:500;font-variant-numeric:tabular-nums}
-.countdown b{color:var(--on-dark);font-family:var(--f-display);font-weight:500;font-size:1.6rem;letter-spacing:0;text-transform:none;margin-right:.35rem;vertical-align:-.1em}
+.arch{justify-self:center;width:min(100%,380px);aspect-ratio:3/4;border:1px solid color-mix(in srgb,var(--on-dark) 70%,transparent);border-bottom:0;border-radius:999px 999px 0 0;display:grid;align-content:center;justify-items:center;text-align:center;padding:2rem 1.5rem;gap:.25rem;position:relative;overflow:hidden;animation:arch 1.2s cubic-bezier(.2,.7,.2,1) both}
+.arch::before{content:"";position:absolute;inset:12px 12px 0;border:1px solid color-mix(in srgb,var(--on-dark) 30%,transparent);border-bottom:0;border-radius:999px 999px 0 0;pointer-events:none;z-index:2}
+.arch .day{font-size:var(--step--1);letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:var(--on-dark-soft)}
+.arch .big{font-family:var(--f-display);font-size:clamp(4rem,3rem + 3vw,5.6rem);line-height:.95;font-variant-numeric:lining-nums;color:var(--on-dark)}
+.arch .month{font-family:var(--f-display);font-style:italic;font-size:var(--step-2);color:var(--on-dark)}
+.arch .year{font-size:1.2rem;letter-spacing:.3em;color:var(--on-dark-soft)}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:999px 999px 0 0}
+.arch.has-photo{padding:0;border-color:var(--on-dark)}
+.arch.has-photo .fallback{display:none}
 @keyframes arch{from{transform:translateY(24px);opacity:.6}to{transform:none;opacity:1}}
 @media (prefers-reduced-motion: reduce){.arch{animation:none}}
 @media (max-width:820px){.arch{width:min(100%,300px)}}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font:500 var(--step--1)/1 var(--f-body);letter-spacing:.18em;text-transform:uppercase;padding:1.1rem 1.6rem;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:var(--bordeaux-deep);text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.btn:hover{background:var(--on-dark);border-color:var(--on-dark);color:var(--bordeaux-deep)}
-.btn.line{background:transparent;color:var(--on-dark);border-color:color-mix(in srgb,var(--on-dark) 45%,transparent)}
-.btn.line:hover{border-color:var(--gold);color:var(--gold)}
-.btn.solid{background:var(--bordeaux);border-color:var(--bordeaux);color:var(--gold)}
-.btn.solid:hover{background:var(--bordeaux-deep);border-color:var(--bordeaux-deep);color:var(--gold)}
-.btn.ghost{background:transparent;color:var(--bordeaux);border-color:var(--bordeaux)}
-.btn.ghost:hover{background:var(--bordeaux);color:var(--gold)}
-.btn[aria-disabled="true"],.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font:600 .95rem/1 var(--f-body);letter-spacing:.2em;text-transform:uppercase;padding:1.05rem 1.6rem;border-radius:999px;border:1px solid var(--burgundy);background:var(--burgundy);color:var(--on-dark);text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--burgundy-deep);border-color:var(--burgundy-deep);color:var(--on-dark)}
+.btn.light{background:var(--on-dark);border-color:var(--on-dark);color:var(--burgundy)}
+.btn.light:hover{background:var(--cream-deep);border-color:var(--cream-deep);color:var(--burgundy-deep)}
+.btn.line{background:transparent;color:var(--on-dark);border-color:color-mix(in srgb,var(--on-dark) 55%,transparent)}
+.btn.line:hover{border-color:var(--on-dark);background:color-mix(in srgb,var(--on-dark) 10%,transparent)}
+.btn.ghost{background:transparent;color:var(--burgundy);border-color:var(--burgundy)}
+.btn.ghost:hover{background:var(--burgundy);color:var(--on-dark)}
+.btn[aria-disabled="true"],.btn:disabled{opacity:.55;cursor:not-allowed}
 
 /* ---------- Sections ---------- */
 section{padding-block:clamp(4rem,9vw,7rem)}
 section + section{border-top:1px solid var(--rule)}
+section.band{background:var(--cream-deep);border-top:0}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.75fr);gap:clamp(2rem,6vw,5rem);align-items:start}
 @media (max-width:860px){.split{grid-template-columns:1fr}}
 .sec-head{display:grid;gap:1rem;align-content:start}
 @media (min-width:861px){.sec-head{position:sticky;top:6rem}}
-.sec-head .label{color:var(--bordeaux-soft)}
-.sec-head h2{font-size:var(--step-3);color:var(--bordeaux)}
-.sec-head h2 em{font-style:italic;color:var(--ink)}
+.sec-head .label{color:var(--burgundy-soft)}
+.sec-head h2{font-size:var(--step-3)}
+.sec-head h2 em{font-style:italic}
 
 /* Programme */
 .day-block + .day-block{margin-top:3.5rem}
-.day-title{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-bottom:1px solid var(--bordeaux);padding-bottom:.75rem;margin-bottom:.5rem}
-.day-title h3{font-size:var(--step-2);font-style:italic;color:var(--bordeaux)}
-.day-title .label{color:var(--ink-soft)}
+.day-title{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-bottom:1px solid var(--burgundy);padding-bottom:.75rem;margin-bottom:.5rem}
+.day-title h3{font-size:var(--step-2);font-style:italic}
+.day-title .label{color:var(--burgundy-soft)}
 .timeline{list-style:none;margin:0;padding:0}
 .timeline li{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:1.5rem;padding-block:1.1rem;border-bottom:1px solid var(--rule);align-items:baseline}
-.timeline time{font-family:var(--f-display);font-size:1.6rem;color:var(--bordeaux);font-variant-numeric:lining-nums tabular-nums}
-.timeline strong{font-weight:500;font-size:var(--step-0);display:block}
-.timeline span{color:var(--ink-soft);font-size:.95rem}
+.timeline time,.timeline .then{font-family:var(--f-display);font-size:1.6rem;color:var(--burgundy);font-variant-numeric:lining-nums tabular-nums}
+.timeline .then{font-style:italic;font-size:1.35rem}
+.timeline strong{font-weight:700;font-size:1.3rem;display:block;color:var(--burgundy)}
+.timeline span{font-size:1.1rem}
 
-.places{display:grid;gap:1px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:4rem;background:var(--rule);border:1px solid var(--rule)}
-.place-card{background:var(--ivory);padding:1.75rem 1.5rem;display:grid;gap:.6rem;align-content:start}
-.place-card .label{color:var(--bordeaux-soft);font-size:.72rem}
-.place-card h3{font-size:var(--step-1);color:var(--bordeaux)}
-.place-card address{font-style:normal;color:var(--ink-soft)}
-.place-card .hint{font-size:.92rem;color:var(--ink-soft)}
-.place-card .links{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:.5rem;font-size:var(--step--1);letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+.places{display:grid;gap:1px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));margin-top:4rem;background:var(--rule);border:1px solid var(--rule)}
+.place-card{background:var(--cream-light);padding:1.75rem 1.5rem;display:grid;gap:.6rem;align-content:start}
+.place-card .label{color:var(--burgundy-soft);font-size:.8rem}
+.place-card h3{font-size:var(--step-1)}
+.place-card address{font-style:normal}
+.place-card .hint{font-size:1.05rem;font-style:italic}
+.place-card .links{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:.5rem;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
 
 /* Hébergements */
 .stays{display:grid;gap:0}
-.stay{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem 2rem;padding-block:1.6rem;border-bottom:1px solid var(--rule);align-items:baseline}
-.stay:first-child{border-top:1px solid var(--bordeaux)}
-.stay h3{font-size:var(--step-1);color:var(--bordeaux)}
-.stay p{color:var(--ink-soft);font-size:.95rem;grid-column:1}
-.stay .meta{grid-column:2;grid-row:1 / span 2;display:grid;gap:.4rem;justify-items:end;text-align:right}
-.stay .km{font-family:var(--f-display);font-size:var(--step-1);color:var(--bordeaux);font-variant-numeric:lining-nums}
-.stay .meta span:not(.km){font-size:var(--step--1);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
-.stay a{grid-column:1;font-size:var(--step--1);letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+.stay{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.4rem 2rem;padding-block:1.5rem;border-bottom:1px solid var(--rule);align-items:baseline}
+.stay:first-child{border-top:1px solid var(--burgundy)}
+.stay h3{font-size:var(--step-1)}
+.stay p{grid-column:1;font-size:1.1rem}
+.stay .meta{grid-column:2;grid-row:1 / span 2;display:grid;gap:.3rem;justify-items:end;text-align:right}
+.stay .km{font-family:var(--f-display);font-size:var(--step-1);color:var(--burgundy);font-variant-numeric:lining-nums}
+.stay .meta span:not(.km){font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--burgundy-soft)}
+.stay a{grid-column:1;font-size:.9rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
 @media (max-width:520px){.stay{grid-template-columns:1fr}.stay .meta{grid-column:1;grid-row:auto;justify-items:start;text-align:left;display:flex;gap:1rem;flex-wrap:wrap;align-items:baseline}}
-.note{margin-top:2.5rem;padding:1.25rem 1.5rem;background:var(--gold-pale);max-width:62ch}
-.note strong{font-weight:600;color:var(--bordeaux)}
+.note{margin-top:2.5rem;padding:1.25rem 1.5rem;background:var(--cream-light);border-left:2px solid var(--burgundy);max-width:62ch}
+.note strong{font-weight:700;color:var(--burgundy)}
+.fine{margin-top:1rem;font-size:1rem;font-style:italic;color:var(--burgundy-soft)}
 
 /* RSVP */
-#reponse{background:var(--bordeaux);color:var(--on-dark);border-top:0}
-#reponse .sec-head .label{color:var(--gold)}
-#reponse .sec-head h2{color:var(--on-dark)}
-#reponse .sec-head h2 em{color:var(--gold)}
-#reponse .lead{color:var(--on-dark-soft)}
-.deadline{display:grid;gap:.2rem;margin-top:1rem;padding-top:1.25rem;border-top:1px solid color-mix(in srgb,var(--gold) 40%,transparent)}
-.deadline .label{color:var(--gold)}
-.deadline span:last-child{font-family:var(--f-display);font-style:italic;font-size:var(--step-2);color:var(--on-dark)}
-form,.thanks{background:var(--ivory);color:var(--ink);padding:clamp(1.5rem,4.5vw,3rem);display:grid;gap:1.75rem;border-radius:2px}
+.deadline{display:grid;gap:.2rem;margin-top:1rem;padding-top:1.25rem;border-top:1px solid var(--burgundy)}
+.deadline .label{color:var(--burgundy-soft)}
+.deadline span:last-child{font-family:var(--f-display);font-style:italic;font-size:var(--step-2);color:var(--burgundy)}
+form,.thanks{background:var(--cream-light);padding:clamp(1.5rem,4.5vw,3rem);display:grid;gap:1.75rem;border:1px solid var(--rule)}
 fieldset{border:0;margin:0;padding:0;display:grid;gap:.7rem;min-width:0}
-legend,label.lbl{font-size:var(--step--1);letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:var(--bordeaux);padding:0;margin-bottom:.5rem;display:block}
-.hint{font-size:.85rem;color:var(--ink-soft);font-weight:400;text-transform:none;letter-spacing:0}
-input[type=text],input[type=number],textarea{width:100%;font:inherit;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--rule);border-radius:0;padding:.6rem 0;transition:border-color .2s}
-input[type=text]:focus,input[type=number]:focus,textarea:focus{outline:none;border-bottom:2px solid var(--bordeaux);padding-bottom:calc(.6rem - 1px)}
-input::placeholder,textarea::placeholder{color:#B6A3A0}
+legend,label.lbl{font-size:.9rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--burgundy);padding:0;margin-bottom:.5rem;display:block}
+.hint{font-size:1rem;font-style:italic;font-weight:500;text-transform:none;letter-spacing:0;color:var(--burgundy-soft)}
+input[type=text],input[type=number],textarea{width:100%;font:500 1.2rem/1.4 var(--f-body);color:var(--burgundy-ink);background:transparent;border:0;border-bottom:1px solid var(--rule);border-radius:0;padding:.55rem 0;transition:border-color .2s}
+input[type=text]:focus,input[type=number]:focus{outline:none;border-bottom:2px solid var(--burgundy);padding-bottom:calc(.55rem - 1px)}
+input::placeholder,textarea::placeholder{color:#B88E90;font-style:italic}
 textarea{min-height:6rem;resize:vertical;border:1px solid var(--rule);padding:.75rem}
-textarea:focus{border:1px solid var(--bordeaux)!important;padding:.75rem!important}
+textarea:focus{outline:none;border-color:var(--burgundy)}
 .row{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
 .choice{display:flex;flex-wrap:wrap;gap:.5rem}
 .choice label{position:relative;cursor:pointer}
 .choice input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
-.choice span{display:inline-flex;align-items:center;padding:.6rem 1.05rem;border:1px solid var(--rule);border-radius:999px;font-size:.95rem;transition:background .15s,border-color .15s,color .15s}
-.choice label:hover span{border-color:var(--bordeaux-soft)}
-.choice input:checked + span{background:var(--bordeaux);border-color:var(--bordeaux);color:var(--gold)}
-.choice input:focus-visible + span{outline:2px solid var(--gold);outline-offset:2px}
+.choice span{display:inline-flex;align-items:center;padding:.5rem 1.05rem;border:1px solid var(--rule);border-radius:999px;font-size:1.1rem;color:var(--burgundy-ink);transition:background .15s,border-color .15s,color .15s}
+.choice label:hover span{border-color:var(--burgundy-soft)}
+.choice input:checked + span{background:var(--burgundy);border-color:var(--burgundy);color:var(--on-dark)}
+.choice input:focus-visible + span{outline:2px solid var(--burgundy);outline-offset:2px}
 .attend{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
 .attend label{display:block}
-.attend span{width:100%;justify-content:center;padding:1.1rem;border-radius:2px;font-family:var(--f-display);font-size:var(--step-1);font-style:italic}
-.err{color:#A3122E;font-size:.95rem;font-weight:500}
+.attend span{width:100%;justify-content:center;padding:1rem;border-radius:2px;font-family:var(--f-display);font-size:var(--step-1);font-style:italic}
+.err{color:#9E1030;font-size:1.1rem;font-weight:700}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .form-foot{display:flex;justify-content:flex-end}
 .thanks{text-align:center;justify-items:center;gap:1.25rem}
-.thanks .ring{width:72px;height:72px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 8px var(--ivory),0 0 0 9px var(--gold)}
-.thanks h3{font-size:var(--step-3);color:var(--bordeaux);font-style:italic}
-.thanks .lead{color:var(--ink-soft)}
-.preview-note{font-size:.9rem;color:var(--ink-soft);background:var(--gold-pale);padding:.6rem .9rem}
+.thanks .ring{width:64px;height:64px;border-radius:50%;border:1px solid var(--burgundy);box-shadow:inset 0 0 0 8px var(--cream-light),inset 0 0 0 40px var(--burgundy)}
+.thanks h3{font-size:var(--step-3);font-style:italic}
+.preview-note{font-size:1rem;font-style:italic;background:var(--cream-deep);padding:.6rem .9rem}
 
 /* Cagnotte */
-#cagnotte{background:var(--gold-pale);border-top:0}
-#cagnotte .sec-head .label{color:var(--bordeaux)}
-#cagnotte .sec-head h2 em{color:var(--bordeaux-deep)}
-#cagnotte .lead{color:var(--bordeaux-deep)}
-.gift{display:grid;gap:1.5rem;align-content:start;border-top:1px solid var(--bordeaux);padding-top:2rem}
-.gift h3{font-size:var(--step-3);color:var(--bordeaux);font-style:italic}
-.gift p{color:var(--bordeaux-deep);max-width:52ch}
+.gift{display:grid;gap:1.25rem;align-content:start;border-top:1px solid var(--burgundy);padding-top:2rem}
+.gift h3{font-size:var(--step-3);font-style:italic}
+.gift p{max-width:52ch}
 .gift .btn{justify-self:start}
-.gift .btn.solid[aria-disabled="true"]{opacity:.55}
 
 /* FAQ */
-.faq{border-top:1px solid var(--bordeaux)}
+.faq{border-top:1px solid var(--burgundy)}
 details{border-bottom:1px solid var(--rule)}
-summary{cursor:pointer;list-style:none;padding:1.35rem 0;display:flex;justify-content:space-between;gap:1.5rem;align-items:baseline;font-family:var(--f-display);font-size:var(--step-1);color:var(--ink)}
-summary:hover{color:var(--bordeaux)}
+summary{cursor:pointer;list-style:none;padding:1.3rem 0;display:flex;justify-content:space-between;gap:1.5rem;align-items:baseline;font-family:var(--f-display);font-size:var(--step-1);color:var(--burgundy)}
+summary:hover{color:var(--burgundy-deep)}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:.6rem;height:.6rem;border-right:1.5px solid var(--bordeaux);border-bottom:1.5px solid var(--bordeaux);transform:rotate(45deg) translateY(-3px);transition:transform .2s}
+summary::after{content:"";flex:none;width:.6rem;height:.6rem;border-right:1.5px solid var(--burgundy);border-bottom:1.5px solid var(--burgundy);transform:rotate(45deg) translateY(-3px);transition:transform .2s}
 details[open] summary::after{transform:rotate(-135deg)}
-details p{padding-bottom:1.5rem;color:var(--ink-soft);max-width:62ch}
-.contacts{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:4rem}
-.contact{display:grid;gap:.25rem}
-.contact .label{color:var(--bordeaux-soft);font-size:.72rem}
-.contact .name{font-family:var(--f-display);font-size:var(--step-1);color:var(--bordeaux)}
-.contact .tel{font-variant-numeric:tabular-nums;user-select:all;color:var(--ink-soft)}
+details p{padding-bottom:1.5rem;max-width:62ch}
+.contacts{display:grid;gap:2.25rem 2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-top:4rem}
+.contact{display:grid;gap:.3rem;align-content:start}
+.contact .label{color:var(--burgundy-soft);font-size:.8rem}
+.contact .name{font-family:var(--f-display);font-size:1.3rem;color:var(--burgundy);line-height:1.25}
+.contact .tel{font-variant-numeric:tabular-nums lining-nums;user-select:all}
 
-footer{background:var(--bordeaux-deep);color:var(--on-dark);padding-block:4rem;text-align:center;display:grid;gap:.75rem;justify-items:center}
+footer{background:var(--burgundy-deep);color:var(--on-dark);padding-block:4rem;text-align:center;display:grid;gap:.75rem;justify-items:center}
 footer .sig{font-family:var(--f-display);font-style:italic;font-size:clamp(2rem,1.5rem + 2vw,3rem)}
-footer .sig span{color:var(--gold)}
 footer p.label{color:var(--on-dark-soft)}
 </style>
 </head>
@@ -230,19 +225,25 @@ footer p.label{color:var(--on-dark-soft)}
 <header class="hero" id="accueil">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="label">Nous nous marions</p>
+      <p class="kicker">Que la fête commence</p>
       <h1><span class="line">Julie</span><span class="line"><span class="amp">&amp;</span>Paul</span></h1>
-      <p class="where">Domaine de la Grange Dorée, Saint-Aubin-sur-Drôme. Nous serions heureux de vous compter parmi nous.</p>
+      <div class="when">
+        <span class="date">Samedi 18 septembre 2027</span>
+        <span class="where">Les Sables-d'Olonne &amp; Domaine de la Chopinière, Vendée</span>
+      </div>
+      <p class="countdown" id="countdown" aria-live="polite"><b id="cd-days">—</b><span id="cd-label">jours à attendre</span></p>
       <div class="hero-actions">
-        <a class="btn" href="#reponse">Je réponds</a>
+        <a class="btn light" href="#reponse">Je réponds</a>
         <a class="btn line" href="#programme">Le programme</a>
       </div>
     </div>
-    <div class="arch" aria-label="Samedi 12 juin 2027">
-      <span class="day">Samedi</span>
-      <span class="big">12<i>juin</i></span>
-      <span class="year">2027</span>
-      <p class="countdown" id="countdown" aria-live="polite"><b id="cd-days">—</b><span id="cd-label">jours à attendre</span></p>
+    <div class="arch" id="arch">
+      <div class="fallback" aria-hidden="true" style="display:grid;gap:.25rem;justify-items:center">
+        <span class="day">Samedi</span>
+        <span class="big">18</span>
+        <span class="month">septembre</span>
+        <span class="year">2027</span>
+      </div>
     </div>
   </div>
 </header>
@@ -255,25 +256,22 @@ footer p.label{color:var(--on-dark-soft)}
       <div class="sec-head">
         <p class="label">Le week-end</p>
         <h2>Programme <em>&amp; lieux</em></h2>
-        <p class="lead">Deux jours pour célébrer ensemble, du « oui » à la mairie jusqu'au brunch du dimanche.</p>
+        <p class="lead">De l'église des Sables-d'Olonne au Domaine de la Chopinière, deux jours pour célébrer ensemble.</p>
       </div>
 
       <div>
         <div class="day-block">
-          <div class="day-title"><h3>Le grand jour</h3><span class="label">Samedi 12 juin</span></div>
+          <div class="day-title"><h3>Le grand jour</h3><span class="label">Samedi 18 septembre</span></div>
           <ol class="timeline">
-            <li><time>14:30</time><div><strong>Cérémonie civile</strong><span>Mairie de Saint-Aubin-sur-Drôme</span></div></li>
-            <li><time>16:00</time><div><strong>Cérémonie laïque</strong><span>Sous les tilleuls du verger, au domaine</span></div></li>
-            <li><time>17:30</time><div><strong>Vin d'honneur</strong><span>Cocktail dans la cour du domaine</span></div></li>
-            <li><time>20:00</time><div><strong>Dîner</strong><span>Dans la grange</span></div></li>
-            <li><time>23:00</time><div><strong>Soirée dansante</strong><span>Jusqu'au bout de la nuit</span></div></li>
+            <li><time>14:30</time><div><strong>Cérémonie religieuse</strong><span>Église Notre-Dame-de-Bon-Port, Les Sables-d'Olonne</span></div></li>
+            <li><time>17:30</time><div><strong>Vin d'honneur</strong><span>Domaine de la Chopinière, Sainte-Cécile</span></div></li>
+            <li><span class="then">puis</span><div><strong>Dîner &amp; soirée</strong><span>Dans la continuité du vin d'honneur, au domaine</span></div></li>
           </ol>
         </div>
         <div class="day-block">
-          <div class="day-title"><h3>Le lendemain</h3><span class="label">Dimanche 13 juin</span></div>
+          <div class="day-title"><h3>Le lendemain</h3><span class="label">Dimanche 19 septembre</span></div>
           <ol class="timeline">
-            <li><time>11:30</time><div><strong>Brunch</strong><span>Au bord de la piscine du domaine</span></div></li>
-            <li><time>16:00</time><div><strong>Au revoir</strong><span>On se dit à bientôt</span></div></li>
+            <li><time>12:00</time><div><strong>Brunch</strong><span>Domaine de la Chopinière, Sainte-Cécile</span></div></li>
           </ol>
         </div>
       </div>
@@ -282,64 +280,77 @@ footer p.label{color:var(--on-dark-soft)}
     <div class="wrap">
       <div class="places">
         <article class="place-card">
-          <p class="label">Cérémonie civile · 14:30</p>
-          <h3>Mairie de Saint-Aubin</h3>
-          <address>Place de la Fontaine<br>26000 Saint-Aubin-sur-Drôme</address>
+          <p class="label">Cérémonie religieuse · 14:30</p>
+          <h3>Église Notre-Dame-de-Bon-Port</h3>
+          <address>Place de l'Église<br>85100 Les Sables-d'Olonne</address>
           <div class="links">
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Mairie" target="_blank" rel="noopener">Google Maps ↗</a>
-            <a href="https://waze.com/ul?q=Mairie" target="_blank" rel="noopener">Waze ↗</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%89glise+Notre-Dame-de-Bon-Port%2C+Place+de+l%27%C3%89glise%2C+85100+Les+Sables-d%27Olonne" target="_blank" rel="noopener">Google Maps ↗</a>
+            <a href="https://waze.com/ul?q=%C3%89glise%20Notre-Dame-de-Bon-Port%20Les%20Sables-d%27Olonne&amp;navigate=yes" target="_blank" rel="noopener">Waze ↗</a>
           </div>
         </article>
         <article class="place-card">
-          <p class="label">Cérémonie laïque, réception, brunch</p>
-          <h3>Domaine de la Grange Dorée</h3>
-          <address>Chemin des Tournesols<br>26000 Saint-Aubin-sur-Drôme</address>
-          <p class="hint">À 8 min de la mairie. Parking sur place.</p>
+          <p class="label">Vin d'honneur, dîner, soirée, brunch</p>
+          <h3>Domaine de la Chopinière</h3>
+          <address>La Chopinière<br>85110 Sainte-Cécile</address>
+          <p class="hint">Environ 1 h de route depuis l'église. Parking à côté du domaine.</p>
           <div class="links">
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Domaine" target="_blank" rel="noopener">Google Maps ↗</a>
-            <a href="https://waze.com/ul?q=Domaine" target="_blank" rel="noopener">Waze ↗</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=46.75654%2C-1.14317" target="_blank" rel="noopener">Google Maps ↗</a>
+            <a href="https://waze.com/ul?ll=46.75654%2C-1.14317&amp;navigate=yes" target="_blank" rel="noopener">Waze ↗</a>
           </div>
         </article>
         <article class="place-card">
           <p class="label">Venir en train</p>
-          <h3>Gare de Valence TGV</h3>
-          <address>À 35 min en voiture du domaine</address>
-          <p class="hint">Navette le samedi à 13:30 depuis la gare. Indiquez-le dans votre réponse.</p>
+          <h3>Gare des Sables-d'Olonne</h3>
+          <address>À 10 min à pied de l'église</address>
+          <p class="hint">Pour rejoindre ensuite le domaine, une voiture est nécessaire : pensez au covoiturage.</p>
         </article>
       </div>
     </div>
   </section>
 
   <!-- HÉBERGEMENTS -->
-  <section id="hebergements">
+  <section id="hebergements" class="band">
     <div class="wrap split">
       <div class="sec-head">
         <p class="label">Où dormir</p>
         <h2>Héber&shy;gements</h2>
-        <p class="lead">Le domaine accueille la famille proche. Voici nos adresses aux alentours : réservez tôt, juin est très demandé.</p>
+        <p class="lead">Quelques adresses autour du domaine. Septembre est encore une belle saison en Vendée : réservez tôt.</p>
       </div>
       <div>
         <div class="stays">
           <article class="stay">
-            <h3>Gîte Les Lavandes</h3>
-            <div class="meta"><span class="km">3 km</span><span>6 à 12 pers.</span><span>€€</span></div>
-            <p>Idéal pour partager entre amis. Mentionnez « mariage J&amp;P » à la réservation.</p>
-            <a href="#" target="_blank" rel="noopener">Voir le site ↗</a>
+            <h3>Domaine du Puy Doré</h3>
+            <div class="meta"><span class="km">500 m</span><span>Gîte de groupe</span></div>
+            <p>Hébergement de groupe juste à côté du domaine, idéal pour partager entre amis ou en famille.</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Domaine+du+Puy+Dor%C3%A9+Sainte-C%C3%A9cile+85110" target="_blank" rel="noopener">Voir sur la carte ↗</a>
           </article>
           <article class="stay">
-            <h3>Chambres d'hôtes Le Moulin</h3>
-            <div class="meta"><span class="km">5 km</span><span>5 chambres</span><span>€€</span></div>
-            <p>Petit-déjeuner maison, au calme au bord de la rivière.</p>
-            <a href="#" target="_blank" rel="noopener">Voir le site ↗</a>
+            <h3>Château de Belle-Vue</h3>
+            <div class="meta"><span class="km">Sainte-Cécile</span><span>Chambres d'hôtes</span><span>€€</span></div>
+            <p>Chambres d'hôtes dans un château, sur la commune même du domaine.</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Ch%C3%A2teau+de+Belle-Vue+Sainte-C%C3%A9cile+85110" target="_blank" rel="noopener">Voir sur la carte ↗</a>
           </article>
           <article class="stay">
-            <h3>Hôtel du Centre</h3>
-            <div class="meta"><span class="km">12 km</span><span>Hôtel</span><span>€</span></div>
-            <p>Option pratique et économique, proche de la navette du retour.</p>
-            <a href="#" target="_blank" rel="noopener">Voir le site ↗</a>
+            <h3>Logis Le Grand Turc</h3>
+            <div class="meta"><span class="km">≈ 7 km</span><span>Hôtel-restaurant</span><span>€€</span></div>
+            <p>Hôtel avec restaurant aux Essarts, Essarts-en-Bocage.</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Logis+H%C3%B4tel+Le+Grand+Turc+Essarts-en-Bocage" target="_blank" rel="noopener">Voir sur la carte ↗</a>
+          </article>
+          <article class="stay">
+            <h3>Le Sainte Florence</h3>
+            <div class="meta"><span class="km">≈ 7 km</span><span>Hôtel</span><span>€</span></div>
+            <p>Hôtel simple et pratique à Essarts-en-Bocage.</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Le+Sainte+Florence+Essarts-en-Bocage" target="_blank" rel="noopener">Voir sur la carte ↗</a>
+          </article>
+          <article class="stay">
+            <h3>Hôtel Le Moulin Neuf</h3>
+            <div class="meta"><span class="km">≈ 10 km</span><span>Hôtel</span><span>€</span></div>
+            <p>Hôtel à Chantonnay, à une dizaine de minutes du domaine.</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Contact+H%C3%B4tel+le+Moulin+Neuf+Chantonnay" target="_blank" rel="noopener">Voir sur la carte ↗</a>
           </article>
         </div>
-        <p class="note"><strong>Camping-car ou tente ?</strong> Un pré est réservé sur le domaine. Dites-le-nous dans votre réponse.</p>
+        <p class="note"><strong>Tente ou camping-car ?</strong> C'est possible : cochez-le dans votre réponse et nous vous donnerons les détails.</p>
+        <p class="fine">Distances indicatives depuis le domaine.</p>
       </div>
     </div>
   </section>
@@ -351,7 +362,7 @@ footer p.label{color:var(--on-dark-soft)}
         <p class="label">RSVP</p>
         <h2>Serez-vous <em>des nôtres ?</em></h2>
         <p class="lead">Un formulaire par foyer suffit. Si vos plans changent, répondez à nouveau : nous tiendrons compte de la dernière réponse.</p>
-        <p class="deadline"><span class="label">Réponse souhaitée avant le</span><span>1<sup>er</sup> avril 2027</span></p>
+        <p class="deadline"><span class="label">Réponse souhaitée avant le</span><span>30 juin 2027</span></p>
       </div>
 
       <div>
@@ -382,7 +393,7 @@ footer p.label{color:var(--on-dark-soft)}
                   <input type="number" id="adultes" name="adultes" min="0" max="10" value="1" inputmode="numeric">
                 </div>
                 <div>
-                  <label class="lbl" for="enfants">Enfants <span class="hint">(moins de 12 ans)</span></label>
+                  <label class="lbl" for="enfants">Enfants</label>
                   <input type="number" id="enfants" name="enfants" min="0" max="10" value="0" inputmode="numeric">
                 </div>
               </div>
@@ -395,17 +406,15 @@ footer p.label{color:var(--on-dark-soft)}
               <fieldset>
                 <legend>À quels moments serez-vous là ?</legend>
                 <div class="choice">
-                  <label><input type="checkbox" name="moments" id="m-mairie" value="Mairie" checked><span>Mairie</span></label>
-                  <label><input type="checkbox" name="moments" id="m-laique" value="Cérémonie laïque" checked><span>Cérémonie laïque</span></label>
+                  <label><input type="checkbox" name="moments" id="m-eglise" value="Cérémonie religieuse" checked><span>Cérémonie religieuse</span></label>
                   <label><input type="checkbox" name="moments" id="m-vin" value="Vin d'honneur" checked><span>Vin d'honneur</span></label>
                   <label><input type="checkbox" name="moments" id="m-diner" value="Dîner & soirée" checked><span>Dîner &amp; soirée</span></label>
-                  <label><input type="checkbox" name="moments" id="m-brunch" value="Brunch du dimanche"><span>Brunch du dimanche</span></label>
-                  <label><input type="checkbox" name="moments" id="m-navette" value="Navette gare"><span>Navette depuis la gare</span></label>
+                  <label><input type="checkbox" name="moments" id="m-brunch" value="Brunch du dimanche" checked><span>Brunch du dimanche</span></label>
                 </div>
               </fieldset>
 
               <fieldset>
-                <legend>Régimes alimentaires <span class="hint">(facultatif)</span></legend>
+                <legend>Régimes alimentaires &amp; allergies <span class="hint">(facultatif)</span></legend>
                 <div class="choice">
                   <label><input type="checkbox" name="regimes" id="r-vege" value="Végétarien"><span>Végétarien</span></label>
                   <label><input type="checkbox" name="regimes" id="r-vegan" value="Vegan"><span>Vegan</span></label>
@@ -413,7 +422,19 @@ footer p.label{color:var(--on-dark-soft)}
                   <label><input type="checkbox" name="regimes" id="r-lactose" value="Sans lactose"><span>Sans lactose</span></label>
                   <label><input type="checkbox" name="regimes" id="r-allergie" value="Allergie"><span>Allergie</span></label>
                 </div>
-                <input type="text" id="precisions" name="precisions" placeholder="Précisez : qui, quelle allergie…" aria-label="Précisions sur les régimes alimentaires">
+                <input type="text" id="precisions" name="precisions" placeholder="Précisez : qui, quelle allergie…" aria-label="Précisions sur les régimes et allergies">
+              </fieldset>
+
+              <div>
+                <label class="lbl" for="besoins">Besoins particuliers <span class="hint">(facultatif)</span></label>
+                <input type="text" id="besoins" name="besoins" placeholder="Mobilité réduite, chaise haute, horaires…">
+              </div>
+
+              <fieldset>
+                <legend>Hébergement <span class="hint">(facultatif)</span></legend>
+                <div class="choice">
+                  <label><input type="checkbox" name="camping" id="camping" value="Tente / camping-car"><span>Nous viendrons en tente ou camping-car</span></label>
+                </div>
               </fieldset>
             </div>
           </div>
@@ -429,7 +450,7 @@ footer p.label{color:var(--on-dark-soft)}
           </div>
 
           <p class="err" id="form-err" role="alert" hidden></p>
-          <div class="form-foot"><button class="btn solid" type="submit" id="submit-btn">Envoyer ma réponse</button></div>
+          <div class="form-foot"><button class="btn" type="submit" id="submit-btn">Envoyer ma réponse</button></div>
         </form>
 
         <div class="thanks" id="thanks" hidden tabindex="-1">
@@ -444,16 +465,16 @@ footer p.label{color:var(--on-dark-soft)}
   </section>
 
   <!-- CAGNOTTE -->
-  <section id="cagnotte">
+  <section id="cagnotte" class="band">
     <div class="wrap split">
       <div class="sec-head">
         <p class="label">Cadeaux</p>
         <h2>Notre <em>cagnotte</em></h2>
       </div>
       <div class="gift">
-        <h3>Voyage de noces</h3>
-        <p>Votre présence est notre plus beau cadeau. Si vous souhaitez nous gâter, nous avons ouvert une cagnotte pour notre voyage de noces. Participation libre, en toute discrétion ; une urne sera aussi présente le jour J.</p>
-        <a class="btn solid" id="cagnotte-btn" href="#" target="_blank" rel="noopener">Participer à la cagnotte ↗</a>
+        <h3>Bientôt en ligne</h3>
+        <p>Votre présence est notre plus beau cadeau. Si vous souhaitez nous gâter, notre cagnotte sera bientôt disponible ici. Une urne sera aussi présente le jour J.</p>
+        <a class="btn" id="cagnotte-btn" href="#" target="_blank" rel="noopener">Participer à la cagnotte ↗</a>
       </div>
     </div>
   </section>
@@ -468,46 +489,57 @@ footer p.label{color:var(--on-dark-soft)}
       <div>
         <div class="faq">
           <details>
-            <summary>Y a-t-il un dress code ?</summary>
-            <p>Tenue élégante. Une touche de jaune ou de bordeaux nous ferait très plaisir ! La cérémonie laïque et le cocktail se passent dans l'herbe : préférez talons larges ou chaussures plates.</p>
+            <summary>Comment aller de l'église au domaine ?</summary>
+            <p>Comptez environ 1 h de route entre l'église des Sables-d'Olonne et le Domaine de la Chopinière, à Sainte-Cécile. Le vin d'honneur commence à 17:30. Pensez au covoiturage, surtout si vous venez en train.</p>
           </details>
           <details>
-            <summary>Les enfants sont-ils les bienvenus ?</summary>
-            <p>Oui ! Un espace jeux et une baby-sitter seront prévus pendant le dîner. Indiquez leur nombre et leur âge dans votre réponse.</p>
+            <summary>Où se garer ?</summary>
+            <p>Un parking se trouve à côté du domaine.</p>
           </details>
           <details>
-            <summary>Comment se garer ?</summary>
-            <p>Un grand parking est à disposition au domaine. Le parking de la mairie est limité : pensez au covoiturage.</p>
+            <summary>Peut-on venir en train ?</summary>
+            <p>Oui : la gare des Sables-d'Olonne est à 10 minutes à pied de l'église. Pour rejoindre ensuite le domaine, organisez-vous en covoiturage avec d'autres invités.</p>
           </details>
           <details>
-            <summary>Et s'il pleut ?</summary>
-            <p>Tout est prévu : la cérémonie laïque se replie sous la halle du domaine. Prévoyez une petite laine pour la soirée, les nuits de juin peuvent être fraîches.</p>
+            <summary>Y aura-t-il un photographe ?</summary>
+            <p>Oui, une photographe sera présente pour immortaliser toute la journée. Profitez de chaque moment, nous partagerons ses photos avec vous.</p>
           </details>
           <details>
-            <summary>Peut-on prendre des photos pendant la cérémonie ?</summary>
-            <p>Nous aimerions une cérémonie sans téléphones : notre photographe s'occupe de tout et nous partagerons les photos avec vous. Le reste du temps, faites-vous plaisir !</p>
+            <summary>Peut-on venir avec son animal ?</summary>
+            <p>Non, les animaux ne sont pas autorisés sur le domaine.</p>
+          </details>
+          <details>
+            <summary>Peut-on venir en tente ou en camping-car ?</summary>
+            <p>Oui, c'est possible. Cochez-le dans le formulaire de réponse et nous vous donnerons les détails.</p>
           </details>
           <details>
             <summary>Jusqu'à quand puis-je répondre ?</summary>
-            <p>Merci de répondre avant le 1er avril 2027, pour que nous puissions confirmer le nombre de couverts au traiteur.</p>
+            <p>Merci de répondre avant le 30 juin 2027, pour que nous puissions tout organiser au mieux.</p>
           </details>
         </div>
 
         <div class="contacts">
           <div class="contact">
-            <span class="label">Témoin de Julie</span>
-            <span class="name">Claire Dupont</span>
-            <span class="tel">06 00 00 00 01</span>
-          </div>
-          <div class="contact">
-            <span class="label">Témoin de Paul</span>
-            <span class="name">Antoine Bernard</span>
-            <span class="tel">06 00 00 00 02</span>
-          </div>
-          <div class="contact">
             <span class="label">Les mariés</span>
-            <span class="name">Julie &amp; Paul</span>
-            <span class="tel">adresse@exemple.fr</span>
+            <span class="name">Julie</span>
+            <span class="tel">06 38 13 74 91</span>
+            <span class="name">Paul</span>
+            <span class="tel">07 83 95 96 39</span>
+          </div>
+          <div class="contact">
+            <span class="label">Témoins de Julie</span>
+            <span class="name">Carla Crespin</span>
+            <span class="name">Ulysse Crespin</span>
+          </div>
+          <div class="contact">
+            <span class="label">Témoins de Paul</span>
+            <span class="name">Lucas Guignet</span>
+            <span class="name">Valentine Bourgeois</span>
+          </div>
+          <div class="contact">
+            <span class="label">Autres contacts</span>
+            <span class="name">Pierre &amp; Valérie Bourgeois</span>
+            <span class="name">Eric &amp; Clémence Vanoli</span>
           </div>
         </div>
       </div>
@@ -516,8 +548,8 @@ footer p.label{color:var(--on-dark-soft)}
 </main>
 
 <footer>
-  <p class="sig">Julie <span>&amp;</span> Paul</p>
-  <p class="label">12 · 06 · 2027 <span class="dot" aria-hidden="true"></span> Saint-Aubin-sur-Drôme</p>
+  <p class="sig">Julie &amp; Paul</p>
+  <p class="label">18 · 09 · 2027 — Vendée</p>
 </footer>
 
 <script>
@@ -526,12 +558,26 @@ footer p.label{color:var(--on-dark-soft)}
    ========================================================= */
 const CONFIG = {
   // Date et heure du mariage (début de la cérémonie)
-  dateMariage: "2027-06-12T14:30:00+02:00",
+  dateMariage: "2027-09-18T14:30:00+02:00",
   // URL du script Google (voir le guide). Laisser vide = mode aperçu.
   rsvpEndpoint: "",
-  // Lien de votre cagnotte (Leetchi, Lydia, Lyf…). Laisser vide = bouton désactivé.
-  cagnotteUrl: ""
+  // Lien de votre cagnotte. Laisser vide = bouton désactivé.
+  cagnotteUrl: "",
+  // Photo de vous deux : déposez-la sur GitHub à côté de index.html
+  // et écrivez son nom ici, par ex. "photo.jpg". Laisser vide = date dans l'arche.
+  photo: ""
 };
+
+/* ---------- Photo ---------- */
+(function(){
+  if (!CONFIG.photo) return;
+  const arch = document.getElementById('arch');
+  const img = new Image();
+  img.alt = 'Julie et Paul';
+  img.onload = () => arch.classList.add('has-photo');
+  img.src = CONFIG.photo;
+  arch.appendChild(img);
+})();
 
 /* ---------- Compte à rebours ---------- */
 (function countdown(){
@@ -542,7 +588,7 @@ const CONFIG = {
   if (days > 1) { d.textContent = days; l.textContent = 'jours à attendre'; }
   else if (days === 1) { d.textContent = 'Demain'; l.textContent = ''; }
   else if (days === 0) { d.textContent = 'Jour J'; l.textContent = ''; }
-  else { d.textContent = 'Merci'; l.textContent = 'd’avoir été là'; }
+  else { d.textContent = 'Merci'; l.textContent = 'd\u2019avoir été là'; }
 })();
 
 /* ---------- Cagnotte ---------- */
@@ -592,6 +638,8 @@ const CONFIG = {
       moments: oui ? fd.getAll('moments').join(', ') : '',
       regimes: oui ? fd.getAll('regimes').join(', ') : '',
       precisions: oui ? (fd.get('precisions') || '') : '',
+      besoins: oui ? (fd.get('besoins') || '') : '',
+      camping: oui && fd.get('camping') ? 'Oui' : '',
       contact: fd.get('contact') || '',
       message: fd.get('message') || ''
     });
@@ -607,11 +655,11 @@ const CONFIG = {
       document.getElementById('thanks-title').textContent = oui ? 'Merci, à très vite !' : 'Merci de nous avoir répondu';
       document.getElementById('thanks-text').textContent = oui
         ? 'Votre réponse est bien enregistrée. Nous avons hâte de fêter ça avec vous.'
-        : 'Vous nous manquerez. Merci d’avoir pris le temps de répondre.';
+        : 'Vous nous manquerez. Merci d\u2019avoir pris le temps de répondre.';
       document.getElementById('preview-note').hidden = !preview;
       form.hidden = true; thanks.hidden = false; thanks.focus();
     } catch (x) {
-      showError('L’envoi n’a pas abouti. Vérifiez votre connexion et réessayez ; si le problème persiste, contactez-nous.');
+      showError('L\u2019envoi n\u2019a pas abouti. Vérifiez votre connexion et réessayez ; si le problème persiste, contactez-nous.');
     } finally {
       btn.disabled = false; btn.textContent = 'Envoyer ma réponse';
     }
