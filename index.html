@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Julie &amp; Paul — 18 septembre 2027</title>
 <meta name="description" content="Toutes les informations pour notre mariage et le formulaire de réponse.">
-<meta name="theme-color" content="#E4DACB">
+<meta name="theme-color" content="#5E1A23">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,8 +16,8 @@
    pose dessus. Typographie fine et aérée, photos en grand, burgundy réservé
    aux détails (étiquettes, filets, bouton principal). */
 :root{
-  --table:#E4DACB;          /* fond derrière les pages */
-  --paper:#F6F1E8;          /* page crème */
+  --table:#5E1A23;          /* fond bordeaux derrière les pages */
+  --paper:#F3EBDF;          /* page crème */
   --paper-2:#EFE7DA;        /* zones teintées */
   --text:#2E2622;           /* texte : presque noir, chaud */
   --muted:#75675E;          /* texte secondaire */
@@ -177,7 +177,7 @@ textarea:focus{outline:none;border-color:var(--text)}
 .choice input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer;z-index:1}
 .choice span{display:inline-flex;align-items:center;padding:.6rem 1rem;border:1px solid var(--rule);font-size:.92rem;transition:background .15s,border-color .15s,color .15s}
 .choice label:hover span{border-color:var(--muted)}
-.choice input:checked + span{background:var(--text);border-color:var(--text);color:var(--paper)}
+.choice input:checked + span{background:var(--burgundy);border-color:var(--burgundy);color:var(--on-dark)}
 .choice input:focus-visible + span{outline:1.5px solid var(--burgundy);outline-offset:2px}
 .attend{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
 .attend label{display:block}
@@ -216,6 +216,17 @@ details p{padding:0 0 1.3rem;color:var(--muted);max-width:62ch}
 .end .display{font-size:var(--d-xl);color:var(--text)}
 .end .sign{font-family:var(--f-italic);font-style:italic;font-size:1.7rem;color:var(--burgundy)}
 .end p{color:var(--muted)}
+
+/* Pages bordeaux */
+.page.wine{background:var(--burgundy);color:var(--on-dark)}
+.page.wine .label,.page.wine .display,.page.wine h3,.page.wine .sign{color:var(--on-dark)}
+.page.wine p,.page.wine .intro p,.page.wine .gift p{color:#E9D3CF}
+.page.wine .rule{background:var(--on-dark)}
+.page.wine .gift{border-top-color:rgba(246,241,232,.5)}
+.page.wine .folio{color:#E9D3CF}
+.page.wine .btn.primary{background:var(--on-dark);border-color:var(--on-dark);color:var(--burgundy)}
+.page.wine .btn[aria-disabled="true"]:hover{background:var(--on-dark);color:var(--burgundy)}
+.nav{box-shadow:0 4px 20px rgba(0,0,0,.25)}
 </style>
 </head>
 <body>
@@ -242,7 +253,6 @@ details p{padding:0 0 1.3rem;color:var(--muted);max-width:62ch}
       <span class="rule" aria-hidden="true"></span>
       <p class="date">18 · 09 · 2027</p>
       <p class="where">Samedi 18 septembre 2027 · Les Sables-d'Olonne &amp; Domaine de la Chopinière, en Vendée</p>
-      <p class="welcome">Que la fête commence</p>
       <p class="countdown" id="countdown" aria-live="polite"><b id="cd-days">—</b><span id="cd-label">jours à attendre</span></p>
       <div class="actions">
         <a class="btn primary" href="#reponse">Je réponds</a>
@@ -255,7 +265,7 @@ details p{padding:0 0 1.3rem;color:var(--muted);max-width:62ch}
   </section>
 
   <!-- 2. BIENVENUE -->
-  <section class="page" id="bienvenue">
+  <section class="page wine" id="bienvenue">
     <div class="intro">
       <p class="label">Bienvenue</p>
       <h2 class="display">Avant le grand jour</h2>
@@ -280,8 +290,8 @@ details p{padding:0 0 1.3rem;color:var(--muted);max-width:62ch}
           <div class="day-head"><h3>Samedi</h3><span class="label">18 septembre</span></div>
           <ol class="timeline">
             <li><time>14:30</time><div><strong>Cérémonie religieuse</strong><span class="d">Église Notre-Dame-de-Bon-Port, Les Sables-d'Olonne</span></div></li>
-            <li><time>17:30</time><div><strong>Vin d'honneur</strong><span class="d">Domaine de la Chopinière, Sainte-Cécile</span></div></li>
-            <li><span class="then">puis</span><div><strong>Dîner &amp; soirée</strong><span class="d">Dans la continuité du vin d'honneur, au domaine</span></div></li>
+            <li><time>17:30</time><div><strong>Cocktail</strong><span class="d">Domaine de la Chopinière, Sainte-Cécile</span></div></li>
+            <li><span class="then">puis</span><div><strong>Dîner &amp; soirée</strong><span class="d">Dans la continuité du cocktail, au domaine</span></div></li>
           </ol>
         </div>
         <div class="day">
@@ -449,25 +459,36 @@ details p{padding:0 0 1.3rem;color:var(--muted);max-width:62ch}
                 <legend>À quels moments serez-vous là ?</legend>
                 <div class="choice">
                   <label><input type="checkbox" name="moments" id="m-eglise" value="Cérémonie religieuse" checked><span>Cérémonie religieuse</span></label>
-                  <label><input type="checkbox" name="moments" id="m-vin" value="Vin d'honneur" checked><span>Vin d'honneur</span></label>
+                  <label><input type="checkbox" name="moments" id="m-vin" value="Cocktail" checked><span>Cocktail</span></label>
                   <label><input type="checkbox" name="moments" id="m-diner" value="Dîner & soirée" checked><span>Dîner &amp; soirée</span></label>
                   <label><input type="checkbox" name="moments" id="m-brunch" value="Brunch du dimanche" checked><span>Brunch du dimanche</span></label>
                 </div>
               </fieldset>
 
               <fieldset>
-                <legend>Avez-vous un régime alimentaire et/ou des allergies ?</legend>
+                <legend>Avez-vous un régime alimentaire particulier ?</legend>
                 <div class="choice">
                   <label><input type="checkbox" name="regimes" id="r-aucun" value="Aucun"><span>Non, rien de particulier</span></label>
                   <label><input type="checkbox" name="regimes" id="r-vege" value="Végétarien"><span>Végétarien</span></label>
                   <label><input type="checkbox" name="regimes" id="r-vegan" value="Vegan"><span>Vegan</span></label>
                   <label><input type="checkbox" name="regimes" id="r-gluten" value="Sans gluten"><span>Sans gluten</span></label>
                   <label><input type="checkbox" name="regimes" id="r-lactose" value="Sans lactose"><span>Sans lactose</span></label>
-                  <label><input type="checkbox" name="regimes" id="r-allergie" value="Allergie(s)"><span>Allergie(s)</span></label>
                   <label><input type="checkbox" name="regimes" id="r-autre" value="Autre régime"><span>Autre</span></label>
                 </div>
-                <label class="hint" for="precisions">Précisez : pour qui, quel régime, quelle allergie</label>
-                <input type="text" id="precisions" name="precisions" placeholder="Ex. Léo : allergie aux fruits à coque">
+                <label class="hint" for="precisions">Précisez : pour qui, quel régime</label>
+                <input type="text" id="precisions" name="precisions" placeholder="Ex. Marie : végétarienne">
+              </fieldset>
+
+              <fieldset>
+                <legend>Avez-vous des allergies alimentaires ?</legend>
+                <div class="choice">
+                  <label><input type="radio" name="allergie" id="a-non" value="Non"><span>Non</span></label>
+                  <label><input type="radio" name="allergie" id="a-oui" value="Oui"><span>Oui</span></label>
+                </div>
+                <div id="allergies-detail" hidden>
+                  <label class="hint" for="allergies">Lesquelles, et pour qui ?</label>
+                  <input type="text" id="allergies" name="allergies" placeholder="Ex. Léo : fruits à coque ; Thomas : crustacés">
+                </div>
               </fieldset>
 
               <div>
@@ -511,7 +532,7 @@ details p{padding:0 0 1.3rem;color:var(--muted);max-width:62ch}
   </section>
 
   <!-- 8. CAGNOTTE -->
-  <section class="page" id="cagnotte">
+  <section class="page wine" id="cagnotte">
     <div class="inner split" style="align-items:center">
       <div class="head">
         <p class="label">Cadeaux</p>
@@ -537,7 +558,7 @@ details p{padding:0 0 1.3rem;color:var(--muted);max-width:62ch}
         <div class="faq">
           <details>
             <summary>Comment aller de l'église au domaine ?</summary>
-            <p>Comptez environ 1 h de route entre l'église des Sables-d'Olonne et le Domaine de la Chopinière, à Sainte-Cécile. Le vin d'honneur commence à 17:30. Pensez au covoiturage.</p>
+            <p>Comptez environ 1 h de route entre l'église des Sables-d'Olonne et le Domaine de la Chopinière, à Sainte-Cécile. Le cocktail commence à 17:30. Pensez au covoiturage.</p>
           </details>
           <details>
             <summary>Où se garer ?</summary>
@@ -704,6 +725,7 @@ const CONFIG = {
 
   form.addEventListener('change', e => {
     if (e.target.name === 'presence') ifYes.hidden = e.target.value !== 'Oui';
+    if (e.target.name === 'allergie') document.getElementById('allergies-detail').hidden = e.target.value !== 'Oui';
     if (e.target.name === 'regimes' && e.target.checked) {
       if (e.target === aucun) form.querySelectorAll('input[name=regimes]').forEach(c => { if (c !== aucun) c.checked = false; });
       else aucun.checked = false;
@@ -735,6 +757,7 @@ const CONFIG = {
       moments: oui ? fd.getAll('moments').join(', ') : '',
       regimes: oui ? fd.getAll('regimes').join(', ') : '',
       precisions: oui ? (fd.get('precisions') || '') : '',
+      allergies: oui ? (fd.get('allergie') === 'Oui' ? 'Oui : ' + (fd.get('allergies') || '(non précisé)') : (fd.get('allergie') || '')) : '',
       besoins: oui ? (fd.get('besoins') || '') : '',
       camping: oui && fd.get('camping') ? 'Oui' : '',
       contact: fd.get('contact') || '',
